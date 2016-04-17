@@ -1,0 +1,31 @@
+## Introduction
+
+In this course, you will create a single Cloud9 workspace named _cse322_ and use it for all your assignments.  The purpose of this assignment is to get started with this process by creating an HTML5 Cloud9 workspace and sharing it with the course TA and me.
+
+## Instructions
+
+Create a free [Cloud9](http://c9.io/) account.
+
+Create a Cloud9 workspace named __cse322__ using the _Blank_ project type.  You will do all your work in this workspace for the remainder of the course.
+
+Create a file named _index.html_ in the workspace.  Add some HTML content to the file. Make sure you save the file when you are done.
+
+In the bottom pane of the Cloud9 window, open a terminal window if one is not already open.  Issue the following command to start the Apache2 webserver.
+
+~~~
+apache2 -k start
+~~~
+
+In the terminal window, enter the following command to find out the URL of your website.
+
+~~~
+echo $C9_HOSTNAME
+~~~
+
+Copy the url and use in a new browser tab to visit your website.  Verify that you can view the Web page you created (index.html).
+
+Share your workspace with the course TA and me so that we can evaluate your work through out the course.  The TA's Cloud9 id is __TBA__ and mine is _csusbdt_. Make sure you give us read-write privileges; we can not verify your work without receiving these permissions.
+
+## Submission
+
+Send the course TA an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email.
