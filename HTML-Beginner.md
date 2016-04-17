@@ -1,6 +1,6 @@
 ## Instructions
 
-Create a free account with [Codecademy](http://www.codecademy.com/).
+To do this assignment, you need to first create a free account with [Codecademy](http://www.codecademy.com/).
 
 Complete the following lessons from the [Codecademy HTML/CSS course](http://www.codecademy.com/tracks/web):
 
