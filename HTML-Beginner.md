@@ -15,5 +15,5 @@ After you complete the above lessons, email the course TA a link to your Codecad
 
 ## Notes
 
-* Codecademy has a paid option to get additional content.  This course does not rely on any paid content so there is nothing for you to purchase unless, of course, you want to make use of the paid content for your own purposes.
+* Codecademy has a paid option to get additional content.  This course does not rely on any paid content so there is nothing for you to purchase.
 * The Codecademy lessons are known to have occasional mistakes.  If you suspect a mistake in a particular lesson, you can check the forum comments for discussion and resolution.
