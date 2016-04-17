@@ -5,6 +5,7 @@ Complete the following lessons from the [Codecademy HTML/CSS course](http://www.
 * CSS: An Overview
 * Design a Button for Your Website
 * CSS Selectors
+* CSS Positioning
 
 ## Submission
 
