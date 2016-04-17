@@ -11,7 +11,9 @@ Complete the following lessons from the [Codecademy HTML/CSS course](http://www.
 
 ## Submission
 
-After you complete the above lessons, email the course TA a link to your Codecademy profile. For full credit on this assignment, your profile should a badge for each lesson.  Just so you understand what I'm asking for, [here is a link to my profile](https://www.codecademy.com/csusbdt).
+After you complete the above lessons, email the course TA a link to your Codecademy profile. For full credit on this assignment, your profile should show a badge for each lesson.  
+
+Just so you understand what I'm asking for, [here is a link to my profile](https://www.codecademy.com/csusbdt).
 
 ## Notes
 
