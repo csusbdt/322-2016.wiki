@@ -1,8 +1,5 @@
 Read about [the JSON data representation format](http://json.org/).
 
-See ajax code in [alternatives to jquery](http://youmightnotneedjquery.com/)
-
-
 For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.  Use the browser's _JSON.parse_ function to parse the response into a Javascript object.  The following code accomplishes this and can be used through out the remainder of the course for all ajax requests.
 
 ~~~
