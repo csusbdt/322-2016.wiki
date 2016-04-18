@@ -9,4 +9,6 @@ Complete the following lessons from the [Codecademy Javascript course](https://w
 
 ## Submission
 
-After you complete the above lessons, email the course TA a link to your Codecademy profile. For full credit on this assignment, your profile should show a badge for each lesson listed above. Include the text _Javascript 1 Assignment_ in the subject line and your name in the body of your email.
+After you complete the above lessons, email the course TA a link to your Codecademy profile. Include your name in the email and the text _Javascript 1_ in the subject line of your email.
+
+For full credit on this assignment, your profile should show a badge for each lesson listed above. 
