@@ -28,4 +28,4 @@ Share your workspace with the course TA and me so that we can evaluate your work
 
 ## Submission
 
-Send the course TA an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email.
+Send the course TA an email with a link to your workspace.   Include your name in the email and the text _Cloud9 Assignment_ in the subject line your email.
