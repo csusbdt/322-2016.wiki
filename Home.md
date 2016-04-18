@@ -27,6 +27,6 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Nov 7    | js2    | 100    | [[Javascript 2]]           |           |
 | Nov 14   | ajax1  | 100    | [[Ajax]]                   | TODO: FIX and video |
 | Nov 26   | ajax2  | 200    | [[Ajax2]]                  | FIX       |
-| Nov 2    | bs     | 100    | [[Bootstrap]]              |           |
+| Nov 2    | bs     | 100    | [[Bootstrap]]              | FIX       |
 | Dec 9    | site   | 100    | [[Site]]                   |           |
 
