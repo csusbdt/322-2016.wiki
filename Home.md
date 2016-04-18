@@ -9,6 +9,7 @@ For lightly covered topics, provide references for further reading.
 * Ajax  deep
 * jQuery  light
 * Bootstrap medium
+* [alternatives to jquery](http://youmightnotneedjquery.com/)
 
 # Course Website
 
