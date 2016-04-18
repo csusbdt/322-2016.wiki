@@ -1,14 +1,3 @@
-## Topics
-
-For lightly covered topics, provide references for further reading.
-
-* Apache  light
-* Javascript  medium
-* MySQL  medium, use code school tutorial
-* PHP    medium, use codecademy tutorial
-* Ajax  deep
-* jQuery  light
-* Bootstrap medium
 * [alternatives to jquery](http://youmightnotneedjquery.com/)
 
 # Course Website
