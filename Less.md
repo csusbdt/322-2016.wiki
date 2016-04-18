@@ -13,8 +13,10 @@ Read about [Less](http://lesscss.org/) and use it in client-side mode to generat
   * parent selector
   * functions
 
-## Submission
-
-Send the course TA an email before the assignment deadline with a link to your workspace.  Write _less assignment_ in the subject line of the email.
+## Video
 
 If you are having trouble with this assignment, you can optionally watch [this video walk-through](http://youtu.be/Ifl00rcafWQ) of the assignment.  Note that in this video I do not follow the organizational format required for this course.
+
+## Submission
+
+Send the course TA an email before the assignment deadline with a link to your workspace.   Include your name in the email and the text _Less Assignment_ in the subject line your email.
