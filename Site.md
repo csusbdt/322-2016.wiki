@@ -4,8 +4,8 @@ If you use text from other sites, then you need to state this and provide a link
 
 It is possible to get free web hosting service.  For example, GitHub provides a free means to publish Web pages through a service called _GitHub Pages_.
 
-Example of a student site that includes Ajax:
+Use Facebook API, Google API or other third party API.
+
+Example of a student site that uses League of Legends API:
 
 * [Mark Martinez: Site that uses the League of Legends API](http://www.myfantasylcspoints.xyz/)
-
-Recommendation: use Facebook API, Google API or other third party API.
