@@ -1,5 +1,8 @@
 Maybe cover jQuery first.
 
+* [alternatives to jquery](http://youmightnotneedjquery.com/)
+
+
 ## Instructions
 
 1. In your _cse322_ workspace, create a folder named _bootstrap_.  Place all the work you do for this assignment in this folder.
