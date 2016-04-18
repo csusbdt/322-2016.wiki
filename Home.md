@@ -18,8 +18,8 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 
 | Deadline |   ID   | Points |         Deliverable        |   Notes   |
 |----------|:------:|-------:|----------------------------|-----------|
-| Oct 7    | html   | 100    | [[HTML Beginner]]          |           |
-| Oct 7    | css    | 100    | [[CSS Beginner]]           |           |
+| Oct 7    | html   | 100    | [[HTML]]                   |           |
+| Oct 7    | css    | 100    | [[CSS]]                    |           |
 | Oct 11   | dev    | 100    | [[Dev Tools]]              |           |
 | Oct 12   | c9     |  20    | [[Cloud9]]                 | TODO: video |
 | Oct 27   | less   | 100    | [[Less]]                   |           |
