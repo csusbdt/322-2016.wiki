@@ -7,3 +7,5 @@ It is possible to get free web hosting service.  For example, GitHub provides a 
 Example of a student site that includes Ajax:
 
 * [Mark Martinez: Site that uses the League of Legends API](http://www.myfantasylcspoints.xyz/)
+
+Recommendation: use Facebook API, Google API or other third party API.
