@@ -4,7 +4,9 @@ The abbreviation DOM stands for "document object model."  The DOM provides a way
 
 ## Instructions
 
-Do the 4 [Javascript DOM Tutorials](https://dom-tutorials.appspot.com/).  Create 4 Web pages, one for each of the 4 tutorials.  Each Web page should illustrate the concepts and techniques covered in the corresponding tutorial.
+Do the 4 [Javascript DOM Tutorials](https://dom-tutorials.appspot.com/). You can skip the final exercises and the end of each tutorial.
+
+Create 4 Web pages, one for each of the 4 tutorials.  Each Web page should illustrate the concepts and techniques covered in the corresponding tutorial.  In other words, each Web page should solve a problem similar to the one stated as exercise at the end of the corresponding tutorial.
 
 ## Notes
 
@@ -20,8 +22,9 @@ Tutorial 2 covers the following DOM features.
 
 * innerHTML (don't use for security reasons)
 * removeChild 
-* appendChild (can also be thought of as "moveChild" because it detatches from any existing parent)
+* appendChild (can also be thought of as "moveChild" because it detaches from any existing parent)
 * document.createTextNode()
+* document.createElement()
 
 ## Submission
 
