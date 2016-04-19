@@ -20,9 +20,9 @@ Tutorial 1 covers the following DOM features.
 
 Tutorial 2 covers the following DOM features.
 
-* innerHTML (don't use for security reasons)
-* removeChild 
-* appendChild (can also be thought of as "moveChild" because it detaches from any existing parent)
+* __el__.innerHTML (Don't use for security reasons.)
+* __parent__.removeChild (Needs to be called on the child's parent.)
+* __el__.appendChild (Can also be thought of as "moveChild" because it detaches from any existing parent.)
 * document.createTextNode()
 * document.createElement()
 
