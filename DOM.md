@@ -16,6 +16,13 @@ Tutorial 1 covers the following DOM features.
 * __el__.nextSibling and __el__.previousSibling
 * __el__.parentNode
 
+Tutorial 2 covers the following DOM features.
+
+* innerHTML (don't use for security reasons)
+* removeChild 
+* appendChild (can also be thought of as "moveChild" because it detatches from any existing parent)
+* document.createTextNode()
+
 ## Submission
 
 
