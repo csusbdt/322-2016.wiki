@@ -26,6 +26,13 @@ Tutorial 2 covers the following DOM features.
 * document.createTextNode()
 * document.createElement()
 
+Tutorial 3 covers the following DOM features.
+
+* __el__.onclick (Set to a callback function in which _this_ refers to the element clicked. Not recommended because of possible conflict with libraries that set their own event listeners.)
+* __el__.style
+* __el__.addEventListener('click', __listener__, false) (The listener is called with an event object, which has _target_ as a useful attribute.)
+* __el__.removeEventListener('click', __listener__, false) 
+
 ## Submission
 
 
