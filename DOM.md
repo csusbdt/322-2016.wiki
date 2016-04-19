@@ -32,6 +32,9 @@ Tutorial 3 covers the following DOM features.
 * __el__.style
 * __el__.addEventListener('click', __listener__, false) (The listener is called with an event object, which has _target_ as a useful attribute.)
 * __el__.removeEventListener('click', __listener__, false) 
+* Event listeners are called with event objects.
+   * __event__.target is the element emitting the event.
+   * __event__.preventDefault() supresses normal results of event.
 
 ## Submission
 
