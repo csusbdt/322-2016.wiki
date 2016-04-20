@@ -1,4 +1,4 @@
-## Instructions
+## Background
 
 Read about [the JSON data representation format](http://json.org/).
 
@@ -69,7 +69,7 @@ ajax('ajax-data.json', null, function(resp) {
 
 Start the Apache Web server and test that the Web page displays "Hello."
 
-NEXT STEP: create a PHP script that processes data sent to it.
+The next step is to create a PHP script that processes data sent to it.
 
 Create msg.php with the following contents.
 
@@ -86,4 +86,20 @@ If you send `{ "name": "Bob" }` to msg.php, it will return `{ "msg": "Hello, Bob
 
 Create a file msg.html that contains a text box and a submit button.  When the user types their name into the textbox and then clicks the submit button, the page sends the name (as illustrated above) to msg.php.  When it receives a response, it displays the return message in the Web page.
 
+## Instructions
+
+In your _cse322_ workspace, create a folder named _ajax_.  Place all the work you do for this assignment in this folder.
+
+Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to convert Markdown to HTML in a Web page.  The Web page should have a textarea element for the user to enter multiple lines of Markdown text.  There should also be a transform button.  When the user clicks the transform button, Javascript submits the text to the raw mode GitHub markdown API and renders the result in the Web page.  To do this, you need to make requests to the following url.
+
+~~~
+https://api.github.com/markdown/raw.
+~~~
+
+Do not display the result in a popup window; insert the returned HTML into the document so that it is rendered to the user in the normal way.
+
+Solve this problem by using the XMLHttpRequest object that you learned about in the previous assignment.  Do not use Ajax facilities of a library such as jQuery. Do not use jQuery or other library to insert the result into the document.
+
 ## Submission
+
+Send an email to the course TA with a link to your workspace.  Write _ajax assignment_ in the subject line of the email.
