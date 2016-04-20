@@ -39,15 +39,16 @@ Tutorial 3 covers the following DOM features.
 
 Tutorial 4 covers the following DOM features.
 
-* The XMLHttpRequest constructor.
-   * __req__.open('GET', url)
-   * __req__.onreadystatechange (Set to a response handler function in which _this_ refers to the XMLHttpRequest object.)
-   * __req__.send()
-   * __req__.readyState (Set to 4 when response is complete.)
-   * __req__.status (Set to 200 to indicate success.)
-   * __req__.responseText
-   * __req__.responseXML
-      * __xml__.getAttribute(__attr_name__)
+* __req__ = new XMLHttpRequest()
+* __req__.open('GET', url)
+* __req__.onreadystatechange (Set to a response handler function in which _this_ refers to the XMLHttpRequest object.)
+* __req__.send()
+* __req__.readyState (Set to 4 when response is complete.)
+* __req__.status (Set to 200 to indicate success.)
+* __req__.responseText
+* __req__.responseXML
+   * __xml__.getAttribute(__attr_name__)
+* JSON.parse()
 
 ## Submission
 
