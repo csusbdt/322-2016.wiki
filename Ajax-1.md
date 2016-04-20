@@ -57,6 +57,7 @@ With the ajax function defined above, you can do something like the following to
 <div id="container" />
 
 <script src="ajax.js"></script>
+
 <script>
 /* global ajax */
 var container = document.getElementById('container');
@@ -67,5 +68,7 @@ ajax('ajax-data.json', null, function(resp) {
 ~~~
 
 Start the Apache Web server and test that the Web page displays "Hello."
+
+NEXT STEP: create a PHP script that processes data sent to it.
 
 ## Submission
