@@ -16,7 +16,7 @@ Create 3 Web pages, one for each of the 3 tutorials.  Each Web page should illus
 
 ## Notes
 
-Tutorial 1 covers the following DOM features.
+Tutorial 1 covers the following features for accessing HTML elements.
 
 * document.getElementById()
 * __el__.childNodes
@@ -24,7 +24,7 @@ Tutorial 1 covers the following DOM features.
 * __el__.nextSibling and __el__.previousSibling
 * __el__.parentNode
 
-Tutorial 2 covers the following DOM features.
+Tutorial 2 covers the following features for modifying HTML elements.
 
 * __el__.innerHTML (Don't use for security reasons.)
 * __parent__.removeChild (Needs to be called on the child's parent.)
@@ -32,7 +32,7 @@ Tutorial 2 covers the following DOM features.
 * document.createTextNode()
 * document.createElement()
 
-Tutorial 3 covers the following DOM features.
+Tutorial 3 covers the following features for handling user input events.
 
 * __el__.onclick (Set to a callback function in which _this_ refers to the element clicked. Not recommended because of possible conflict with libraries that set their own event listeners.)
 * __el__.style
