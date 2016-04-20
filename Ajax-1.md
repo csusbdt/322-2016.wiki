@@ -1,5 +1,19 @@
 Read about [the JSON data representation format](http://json.org/).
 
+Tutorial 4 covers the following DOM features.
+
+* __req__ = new XMLHttpRequest()
+* __req__.open('GET', url)
+* __req__.onreadystatechange (Set to a response handler function in which _this_ refers to the XMLHttpRequest object.)
+* __req__.send()
+* __req__.readyState (Set to 4 when response is complete.)
+* __req__.status (Set to 200 to indicate success.)
+* __req__.responseText
+* __req__.responseXML
+   * __xml__.getAttribute(__attr_name__)
+* JSON.parse()
+
+
 For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.  Use the browser's _JSON.parse_ function to parse the response into a Javascript object.  The following code accomplishes this and can be used through out the remainder of the course for all ajax requests.
 
 ~~~
