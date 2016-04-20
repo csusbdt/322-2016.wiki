@@ -1,4 +1,4 @@
-TODO: fix dates, add syllabus, record 2 videos, adjust scores
+TODO: fix dates, add syllabus, record 2 videos
 
 __CSE 322 Web Page Programming at CSUSB in Fall 2016__
 
