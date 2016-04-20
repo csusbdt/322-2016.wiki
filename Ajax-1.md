@@ -71,4 +71,19 @@ Start the Apache Web server and test that the Web page displays "Hello."
 
 NEXT STEP: create a PHP script that processes data sent to it.
 
+Create msg.php with the following contents.
+
+~~~
+<?php 
+$array = [
+    "msg" => "Hello, " . $_POST['name'] . "."
+];
+echo json_encode($array); 
+?>
+~~~
+
+If you send `{ "name": "Bob" }` to msg.php, it will return `{ "msg": "Hello, Bob." }`
+
+Create a file msg.html that contains a text box and a submit button.  When the user types their name into the textbox and then clicks the submit button, the page sends the name (as illustrated above) to msg.php.  When it receives a response, it displays the return message in the Web page.
+
 ## Submission
