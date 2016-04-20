@@ -1,7 +1,4 @@
-# Course Website
-
-__CSE 322 Web Page Programming at CSUSB in Fall 2015__
-
+__CSE 322 Web Page Programming at CSUSB in Fall 2016__
 
 | Deadline |   ID   | Points |         Deliverable        |   Notes   |
 |----------|:------:|-------:|----------------------------|-----------|
