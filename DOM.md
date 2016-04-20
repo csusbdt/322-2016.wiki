@@ -38,6 +38,7 @@ Tutorial 3 covers the following DOM features.
 
 ## Submission
 
+Send the course TA an email with a link to your workspace. Include your name in the email and the text _DOM Assignment_ in the subject line your email.
 
 
 
