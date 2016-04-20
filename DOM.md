@@ -1,6 +1,6 @@
 ## Overview
 
-The abbreviation DOM stands for "document object model."  The DOM provides a way for Javascript to access HTML content in a Web page in an object-oriented way.  This allows the developer to modify the Web page through Javascript.
+The abbreviation DOM stands for _document object model._  The DOM provides a way for Javascript to access HTML content in a Web page in an object-oriented way.  This allows the developer to modify the Web page through Javascript.
 
 ## Instructions
 
