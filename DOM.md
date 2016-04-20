@@ -2,6 +2,8 @@
 
 The abbreviation DOM stands for _document object model._  The DOM provides a way for Javascript to access HTML content in a Web page in an object-oriented way.  This allows the developer to modify the Web page through Javascript.
 
+Many developers use jQuery to interact with the DOM.  However, there are [simple alternatives to jQuery](http://youmightnotneedjquery.com/) in many cases.  Regardless of whether you use jQuery or other similar library in the future, it's a beneficial learning experience to interact directly with the DOM.  As a result, you'll have a better idea about whether you really need the overhead of jQuery and you'll have a better idea of what these libraries do and how they work.
+
 ## Instructions
 
 Do the first 3 tutorials from [Javascript DOM Tutorials](https://dom-tutorials.appspot.com/). You can skip the final exercises and the end of each tutorial.
