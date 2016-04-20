@@ -4,9 +4,9 @@ The abbreviation DOM stands for "document object model."  The DOM provides a way
 
 ## Instructions
 
-Do the 4 [Javascript DOM Tutorials](https://dom-tutorials.appspot.com/). You can skip the final exercises and the end of each tutorial.
+Do the first 3 tutorials from [Javascript DOM Tutorials](https://dom-tutorials.appspot.com/). You can skip the final exercises and the end of each tutorial.
 
-Create 4 Web pages, one for each of the 4 tutorials.  Each Web page should illustrate the concepts and techniques covered in the corresponding tutorial.  In other words, each Web page should solve a problem similar to the one stated as exercise at the end of the corresponding tutorial.
+Create 3 Web pages, one for each of the 3 tutorials.  Each Web page should illustrate the concepts and techniques covered in the corresponding tutorial.  In other words, each Web page should solve a problem similar to the one stated as exercise at the end of the corresponding tutorial.
 
 ## Notes
 
@@ -35,9 +35,6 @@ Tutorial 3 covers the following DOM features.
 * Event listeners are called with event objects.
    * __event__.target is the element emitting the event.
    * __event__.preventDefault() supresses normal results of event.
-
-
-
 
 ## Submission
 
