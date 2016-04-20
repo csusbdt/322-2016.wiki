@@ -1,8 +1,19 @@
+## Preparation
+
+Read about [normalize.css](https://necolas.github.io/normalize.css/).
+
+Decide on a Web hosting service that you can use to publish a website.  It is possible to get free web hosting service.  For example, GitHub provides a means to publish Web pages through a service called _GitHub Pages_.
+
 ## Instructions
 
-Build a public website through some web hosting service. It is possible to get free web hosting service.  For example, GitHub provides free tier usage with a means to publish Web pages through a service called _GitHub Pages_.
+Build a public website through some web hosting service.
 
-The site should be responsive to device size, displaying differently between laptops and phones.  The site should be complete; there should be no unfinished areas under construction.  The site should use Ajax to make use of some third party service such as Facebook, Google, Twitter etc.
+The site should ...
+
+* use normalize.css.
+* use Ajax to make use of some third party service such as Facebook, Google, Twitter etc.
+* be responsive to device size, displaying differently between laptops and phones.
+* be complete -- there should be no unfinished areas under construction.  
 
 If you use text or images from other sites, then you need to state this and provide a link to the source.
 
