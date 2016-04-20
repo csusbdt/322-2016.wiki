@@ -1,5 +1,3 @@
-* [alternatives to jquery](http://youmightnotneedjquery.com/)
-
 # Course Website
 
 __CSE 322 Web Page Programming at CSUSB in Fall 2015__
