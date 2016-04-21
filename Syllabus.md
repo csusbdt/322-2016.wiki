@@ -7,7 +7,7 @@
   <dt>Textbook</dt>           <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>         <dd>Dr. David Turner</dd>
   <dt>Email</dt>              <dd>dturner@csusb.edu</dd>
-  <dt>Office hours</dt>       <dd>Mon/Wed 3:30 - 5:30, JB 340</dd>
+  <dt>Office hours</dt>       <dd>TBA</dd>
   <dt>Teaching Assistant</td> <dd>TBA</dd>
   <dt>Course website</dt>     <dd><a href="https://github.com/csusbdt/322-2016/wiki">https://github.com/csusbdt/322-2016/wiki</a><dd>
 </dl>
@@ -16,9 +16,9 @@
 
 ## Course Format
 
-This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/322-2015/wiki).
+This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/322-2016/wiki).
 
-At the end of each assignment, you will send me an email with information described in the assignment instructions.  I will evaluate your work by looking at your source code in addition to accessing your deployed application code from a browser.
+At the end of each assignment, you will send the course teaching assistant an email with information described in the assignment instructions.  They will evaluate your work by looking at your source code and running your applications.
 
 ## System Requirements
 
@@ -32,10 +32,10 @@ desktop computers and mobile devices.
 ## Learning Objectives
 
 - Learn how to build Web pages for desktop browsers and mobile devices using HTML, CSS and Javascript.
-- Learn how to build native mobile applications using Web application techniques.
+- Learn the multipage and single page Web application design patterns.
 - Learn how to use cloud computing services to develop and deploy Web applications.
 
-##Labs/Assignments
+## Assignments
 
 In this course, you will complete a sequence of assignments. The assignments involve research, programming and problem solving.
 
