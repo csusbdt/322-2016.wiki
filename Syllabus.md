@@ -12,7 +12,7 @@
   <dt>Course website</dt>     <dd><a href="https://github.com/csusbdt/322-2016/wiki">https://github.com/csusbdt/322-2016/wiki</a><dd>
 </dl>
 
-[Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
+[Grade Sheet](https://docs.google.com/spreadsheets/d/1JgmYspMGRsYFYtZKRpGg8qJ_2H632UR9xwKLzG5TH7c/pubhtml?gid=1&single=true)
 
 ## Course Format
 
