@@ -12,6 +12,6 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2016__
 | Oct 29   | js1    | 100    | [[Javascript 1]]           |           |
 | Nov 5    | js2    | 100    | [[Javascript 2]]           |           |
 | Nov 12   | dom    | 120    | [[DOM]]                    |           |
-| Nov 19   | ajax1  | 120    | [[Ajax]]                   | TODO: video |
+| Nov 19   | ajax   | 120    | [[Ajax]]                   | TODO: video |
 | Dec 5    | site   | 150    | [[Site]]                   |           |
 
