@@ -1,5 +1,3 @@
-TODO: record 2 videos
-
 __CSE 322 Web Page Programming at CSUSB in Fall 2016__
 
 | Deadline |   ID   | Points |         Deliverable        |   Notes   |
