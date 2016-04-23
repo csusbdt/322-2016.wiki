@@ -8,7 +8,7 @@ In the following 3 videos, I walk through the following examples, which explain 
 
 * [Video 1](https://youtu.be/_YiBH2knJpE)
 * [Video 2](https://youtu.be/cKmV4i5kQVg)
-* [Video 3]()
+* [Video 3](https://youtu.be/_5uly1YlW-Y)
 
 Create some data in the JSON format.  Place the following in a file named _ajax-data.json_.
 
