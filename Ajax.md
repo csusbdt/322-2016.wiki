@@ -4,7 +4,7 @@ Read about [the JSON data representation format](http://json.org/).
 
 ## Video
 
-In the following 3 videos, I walk through the following examples, which explain Ajax and a little bit of PHP.  I do not solve the GitHub Markdown API problem stated in the instructions but I do present a foundation of code to solve it.  You can optionally watch these videos if you want to hear what I have to say.
+In the following 3 videos, I walk through the examples given below, which explain Ajax and a little bit of PHP.  I do not solve the GitHub Markdown API problem stated in the instructions but I do present a foundation to solve it.  You may optionally watch these videos if you want to hear what I have to say.
 
 * [Video 1](https://youtu.be/_YiBH2knJpE)
 * [Video 2](https://youtu.be/cKmV4i5kQVg)
