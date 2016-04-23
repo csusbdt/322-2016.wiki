@@ -94,7 +94,7 @@ In your _cse322_ workspace, create a folder named _ajax_.  Place all the work yo
 Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to convert Markdown to HTML in a Web page.  The Web page should have a textarea element for the user to enter multiple lines of Markdown text.  There should also be a transform button.  When the user clicks the transform button, Javascript submits the text to the raw mode GitHub markdown API and renders the result in the Web page.  To do this, you need to make requests to the following url.
 
 ~~~
-https://api.github.com/markdown/raw.
+https://api.github.com/markdown.
 ~~~
 
 Do not display the result in a popup window; insert the returned HTML into the document so that it is rendered to the user in the normal way.
