@@ -2,6 +2,10 @@
 
 In this course, you will create a single Cloud9 workspace named _cse322_ and use it for all your assignments.  The purpose of this assignment is to get started with this process by creating an HTML5 Cloud9 workspace and sharing it with the course TA and me.
 
+## Video
+
+I created [a video to show how to do this assignment](https://youtu.be/o8tCbaGg-cE).  You don't need to watch the video because the instructions are complete.
+
 ## Instructions
 
 Create a free [Cloud9](http://c9.io/) account.
