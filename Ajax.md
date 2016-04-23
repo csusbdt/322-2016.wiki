@@ -75,8 +75,9 @@ Create msg.php with the following contents.
 
 ~~~
 <?php 
+$request = json_decode(file_get_contents("php://input"), true);
 $array = [
-    "msg" => "Hello, " . $_POST['name'] . "."
+    "msg" => "Hello, " . $request.name . "."
 ];
 echo json_encode($array); 
 ?>
