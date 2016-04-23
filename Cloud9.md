@@ -4,7 +4,7 @@ In this course, you will create a single Cloud9 workspace named _cse322_ and use
 
 ## Video
 
-I created [a video to show how to do this assignment](https://youtu.be/o8tCbaGg-cE).  You don't need to watch the video because the instructions are complete.
+I created [a video to show how to do this assignment](https://youtu.be/o8tCbaGg-cE).  However, you don't need to watch the video because the instructions are complete.
 
 ## Instructions
 
