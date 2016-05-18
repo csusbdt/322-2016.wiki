@@ -11,7 +11,7 @@ In the following 4 videos, I walk through the examples given below, which explai
 * [Video 3](https://youtu.be/_5uly1YlW-Y)
 * [Video 4](https://youtu.be/4pTLHCDWVbo)
 
-Create some data in the JSON format.  Place the following in a file named _ajax-data.json_.
+Create some data in the JSON format.  Place the following in a file named _ajax-data.json_.  Later on, we will retrieve this data and add it to a Web page using Javascript.
 
 ~~~
 {
@@ -19,13 +19,13 @@ Create some data in the JSON format.  Place the following in a file named _ajax-
 }
 ~~~
 
-Create a file named _ajax.js_ with the following implementation of a function named _ajax_.
+Create a file named _ajax.js_ with the following implementation of a function named _ajax_.  This file defines a function named _ajax_, which we can reuse within a Web application.
 
 ~~~
 // ajax.js
 //
 // The following ajax function assumes that all data sent and received is in
-// the form of a json encoded object sent using an http POST.
+// the form of a json encoded object sent using an http POST message.
 function ajax(url, reqObj, handler) {
     var req = new XMLHttpRequest();
     if (!req) {
@@ -60,7 +60,7 @@ function ajax(url, reqObj, handler) {
 }
 ~~~
 
-With the ajax function defined above, you can do something like the following to retrieve JSON data and insert it into the Web page.  Create a file named _index.html_ with the following contents.
+With the ajax function defined above, you can do something like the following to retrieve JSON data and insert it into the Web page.  To verify this, create a file named _index.html_ with the following contents.
 
 ~~~
 <div id="container" />
@@ -76,11 +76,11 @@ ajax('ajax-data.json', null, function(resp) {
 </script>
 ~~~
 
-Start the Apache Web server and test that the Web page displays "Hello."
+Start the Apache Web server and test that the Web page displays "Hello."  Change the message data to say _goodbye_ and then reload the Web page to see the effect: the Web page should now say "Goodbye."
 
-The next step is to create a PHP script that processes data sent to it.
+The next step is understand how to process data on the server side.  For this purpose, we will create a PHP script.
 
-Create msg.php with the following contents.
+Create _msg.php_ with the following contents.
 
 ~~~
 <?php 
@@ -92,15 +92,15 @@ echo json_encode($array);
 ?>
 ~~~
 
-If you send `{ "name": "Bob" }` to msg.php, it will return `{ "msg": "Hello, Bob." }`
+The expression `file_get_contents("php://input")` simply retrieves as a string the body of the http request message sent by Javascript running inside the browser.  We pass this string into the _json_decode_ function to convert the string into a PHP associative array, which we name _$request_.  We then create a new associative array named _array_ with a single entry with key _msg_.  The last line of the script converts the array into a json string with a call to _json_encode_ and then writes this string into the output stream with the echo command.  As a result, if you send `{ "name": "Bob" }` to msg.php, it will return `{ "msg": "Hello, Bob." }`
 
-Create a file msg.html that contains a text box and a submit button.  When the user types their name into the textbox and then clicks the submit button, the page sends the name (as illustrated above) to msg.php.  When it receives a response, it displays the return message in the Web page.
+Create a file named _msg.html_ that contains a text box and a submit button.  When the user types their name into the textbox and then clicks the submit button, have the page send the name (as illustrated above) to msg.php.  When Javscript receives a response, it should display the returned message in the Web page.
 
 ## Instructions
 
 In your _cse322_ workspace, create a folder named _ajax_.  Place all the work you do for this assignment in this folder.
 
-Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to convert Markdown to HTML in a Web page.  The Web page should have a textarea element for the user to enter multiple lines of Markdown text.  There should also be a transform button.  When the user clicks the transform button, Javascript submits the text to the raw mode GitHub markdown API and renders the result in the Web page.  To do this, you need to make requests to the following url.
+Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to convert Markdown to HTML in a Web page.  The Web page should have a textarea element for the user to enter multiple lines of Markdown text.  There should also be a transform button.  When the user clicks the transform button, Javascript submits the text to the GitHub markdown API and renders the result in the Web page.  To do this, you need to make requests to the following url.
 
 ~~~
 https://api.github.com/markdown.
