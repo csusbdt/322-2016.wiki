@@ -50,7 +50,7 @@ function ajax(url, reqObj, handler) {
                 }
                 handler(resp);
             } else {
-                handler({ result: 'error', msg: 'There was a problem with the request.'});
+                handler({ result: 'error', msg: 'Ajax error, status: ' + this.status});
             }
         }
     };
