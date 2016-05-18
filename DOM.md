@@ -12,7 +12,7 @@ The MDN maintains comprehensive documentation on client-side Web development, in
 
 Do the first 3 tutorials from [Javascript DOM Tutorials](https://dom-tutorials.appspot.com/). You can skip the final exercises and the end of each tutorial.
 
-Create 3 Web pages, one for each of the 3 tutorials.  Each Web page should illustrate the concepts and techniques covered in the corresponding tutorial.  In other words, each Web page should solve a problem similar to the one stated as exercise at the end of the corresponding tutorial.
+Create 3 Web pages, one for each of the 3 tutorials.  Each Web page should illustrate the concepts and techniques covered in the corresponding tutorial.  In other words, each Web page should solve a problem similar to the one stated as an exercise at the end of the corresponding tutorial.
 
 ## Notes
 
