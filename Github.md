@@ -14,5 +14,5 @@ Note: If you took my CSE 201 course you may have completed the command line tuto
 
 After you complete the above courses, email the course TA a link to your Codecademy profile.  Include your name in the email and the text _Github Assignment_ in the subject line your email and CC the instructor.
 
-For full credit on this assignment, your profile should show a completed skill for each of the 3 courses listed above.
+For full credit on this assignment, your profile should show completion of the 3 tutorials listed above.
 
