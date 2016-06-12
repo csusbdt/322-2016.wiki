@@ -5,8 +5,8 @@
   <dt>Prerequisites</dt>      <dd>CSE 202 or programming experience</dd>
   <dt>Class format</dt>       <dd>online</dd>
   <dt>Textbook</dt>           <dd>Various readings available for free on the Web</dd>
-  <dt>Instructor</dt>         <dd>Dr. David Turner</dd>
-  <dt>Email</dt>              <dd>dturner@csusb.edu</dd>
+  <dt>Instructor</dt>         <dd>TBA</dd>
+  <dt>Email</dt>              <dd>TBA</dd>
   <dt>Office hours</dt>       <dd>TBA</dd>
   <dt>Teaching Assistant</td> <dd>TBA</dd>
   <dt>Course website</dt>     <dd><a href="https://github.com/csusbdt/322-2016/wiki">https://github.com/csusbdt/322-2016/wiki</a><dd>
