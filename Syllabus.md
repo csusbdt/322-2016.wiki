@@ -8,7 +8,6 @@
   <dt>Instructor</dt>         <dd>TBA</dd>
   <dt>Email</dt>              <dd>TBA</dd>
   <dt>Office hours</dt>       <dd>TBA</dd>
-  <dt>Teaching Assistant</td> <dd>TBA</dd>
   <dt>Course website</dt>     <dd><a href="https://github.com/csusbdt/322-2016/wiki">https://github.com/csusbdt/322-2016/wiki</a><dd>
 </dl>
 
