@@ -5,19 +5,17 @@
   <dt>Prerequisites</dt>      <dd>CSE 202 or programming experience</dd>
   <dt>Class format</dt>       <dd>online</dd>
   <dt>Textbook</dt>           <dd>Various readings available for free on the Web</dd>
-  <dt>Instructor</dt>         <dd>TBA</dd>
-  <dt>Email</dt>              <dd>TBA</dd>
+  <dt>Instructor</dt>         <dd>Peter Watson</dd>
+  <dt>Email</dt>              <dd>pwatson@csusb.edu</dd>
   <dt>Office hours</dt>       <dd>TBA</dd>
   <dt>Course website</dt>     <dd><a href="https://github.com/csusbdt/322-2016/wiki">https://github.com/csusbdt/322-2016/wiki</a><dd>
 </dl>
-
-[Grade Sheet](https://docs.google.com/spreadsheets/d/1JgmYspMGRsYFYtZKRpGg8qJ_2H632UR9xwKLzG5TH7c/pubhtml?gid=1&single=true)
 
 ## Course Format
 
 This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/322-2016/wiki).
 
-At the end of each assignment, you will send the course teaching assistant an email with information described in the assignment instructions.  They will evaluate your work by looking at your source code and running your applications.
+At the end of each assignment, you will send the instructor an email with information described in the assignment instructions.  He or she will evaluate your work by looking at your source code and running your applications.
 
 ## System Requirements
 
