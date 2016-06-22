@@ -1,6 +1,6 @@
 ## Introduction
 
-In this course, you will create a single Cloud9 workspace named _cse322_ and use it for all your assignments.  The purpose of this assignment is to get started with this process by creating an HTML5 Cloud9 workspace and sharing it with the course TA and me.
+In this course, you will create a Cloud9 workspace named _cse322_ and use it for several assignments.  The purpose of this assignment is to get started with this process by creating a Cloud9 workspace and sharing it with the instructor.
 
 ## Video
 
