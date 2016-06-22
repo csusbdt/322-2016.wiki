@@ -28,8 +28,8 @@ echo $C9_HOSTNAME
 
 Copy the url and use in a new browser tab to visit your website.  Verify that you can view the Web page you created (index.html).
 
-Share your workspace with me so that I can evaluate your work throughout the course.  My Cloud9 id is _peterwatson_. Make sure you give us read-write privileges; we can not verify your work without receiving these permissions.
+Share your workspace with the course instructor so they can evaluate your work throughout the course.  See the course syllabus to obtain the instructor's Cloud9 id.  Make sure you give the instructor read-write privileges; they can not verify your work without receiving these permissions.
 
 ## Submission
 
-Send the me an email with a link to your workspace.   Include your name in the email and the text _Cloud9 Assignment_ in the subject line your email.
+Send the instructor an email with a link to your workspace.   Include your name in the email and the text _Cloud9 Assignment_ in the subject line your email.
