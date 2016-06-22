@@ -23,4 +23,4 @@ Example of a student site that uses the League of Legends API:
 
 ## Submission
 
-Send the course instructor an email with a link to your site. Include your name in the email and the text _Site Assignment_ in the subject line your email.
+Send the instructor an email with a link to your site. Include your name in the email and the text _Site Assignment_ in the subject line your email.
