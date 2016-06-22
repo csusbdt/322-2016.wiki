@@ -16,4 +16,4 @@ Select another desktop browser, such as Firefox, Safari or Internet Explorer and
 
 ## Submission
 
-To complete this assignment, email the course TA a link to your public Code School report card and the name of the alternative browser you studied. Include your name in the email and the text _Dev Tools Assignment_ in the subject line your email.
+To complete this assignment, email the instructor a link to your public Code School report card and the name of the alternative browser you studied. Include your name in the email and the text _Dev Tools Assignment_ in the subject line your email.
