@@ -15,6 +15,10 @@ After you complete the above lessons, email the instructor a link to your Codeca
 
 For full credit on this assignment, your profile should show a badge for each lesson.
 
+## Optional
+
+Apply what you've learned in this assignment to by creating Web pages in your Cloud9 workspace.
+
 ## Notes
 
 * Codecademy has a paid option to get additional content.  This course does not rely on any paid content so there is nothing for you to purchase.
