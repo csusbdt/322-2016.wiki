@@ -19,4 +19,4 @@ If you are having trouble with this assignment, you can optionally watch [this v
 
 ## Submission
 
-Send the course TA an email before the assignment deadline with a link to your workspace.   Include your name in the email and the text _Less Assignment_ in the subject line your email.
+Send the instructor an email before the assignment deadline with a link to your workspace.   Include your name in the email and the text _Less Assignment_ in the subject line your email.
