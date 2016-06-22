@@ -104,4 +104,4 @@ Create a file named _msg.html_ that contains a text box and a submit button.  Wh
 
 ## Submission
 
-Send an email to the course TA with a link to your workspace.  Write _ajax assignment_ in the subject line of the email.
+Send an email to the instructor with a link to your workspace.  Write _ajax assignment_ in the subject line of the email.
