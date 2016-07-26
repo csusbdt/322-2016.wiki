@@ -1,3 +1,8 @@
+# TODO
+
+* Add http message header _Content-type: application/json_ from the server side.
+* Redo videos.
+
 ## Background
 
 Read about [the JSON data representation format](http://json.org/).
