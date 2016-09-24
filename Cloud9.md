@@ -11,9 +11,9 @@ I created [a video to show how to do this assignment](https://youtu.be/o8tCbaGg-
 Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account.  Then do the following.
 
 * Create a new workspace within the csusb team with these options:
-** Workspace name: cse322
-** Template: Blank
-** Access: Public
+   * Workspace name: cse322
+   * Template: Blank
+   * Access: Public
 * Open the new workspace you created
 * Click _Share_ in the top right corner.
 * Under the _Invite People_ box, invite _peterwatson_ with _RW_ access.
