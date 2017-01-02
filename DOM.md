@@ -44,7 +44,7 @@ Tutorial 3 covers the following features for handling user input events.
 
 ## Submission
 
-Send the teaching assistant an email with a link to your workspace. Include your name in the email and the text _DOM Assignment_ in the subject line your email.
+Send the instructor an email with a link to your workspace. Include your name in the email and the text _DOM Assignment_ in the subject line your email.
 
 
 
